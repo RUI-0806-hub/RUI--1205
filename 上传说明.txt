@@ -1,0 +1,11 @@
+﻿GitHub Pages 上传说明
+
+请把本文件夹“里面的全部内容”上传到 RUI--1205 仓库根目录：
+- index.html
+- styles.css
+- app.js
+- assets 文件夹
+- .nojekyll
+
+最终仓库根目录中应当直接看到 index.html 和 assets 文件夹。
+不要把本文件夹再套一层上传。
